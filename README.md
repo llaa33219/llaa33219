@@ -23,7 +23,7 @@
 
 ## 👀 What's on my radar
  - https://huggingface.co/burner22/numbat
- - https://huggingface.co/ElectronGirl/anima-ref-adapter
+ - https://huggingface.co/KORMo-VL/KORMo-Web-11B
  - https://huggingface.co/KRAFTON
  - https://huggingface.co/raincandy-u/MacroStories
  - https://huggingface.co/datasets/HuggingFaceBio/FineDNA
