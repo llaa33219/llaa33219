@@ -22,9 +22,9 @@
 [🔗 bloupla.net](https://bloupla.net)
 
 ## 👀 What's on my radar
- - https://huggingface.co/burner22/numbat
- - https://huggingface.co/KORMo-VL/KORMo-Web-11B
- - https://huggingface.co/KRAFTON
- - https://huggingface.co/raincandy-u/MacroStories
- - https://huggingface.co/datasets/HuggingFaceBio/FineDNA
- - https://huggingface.co/LiquidAI/LFM3-Omni-2B
+ - https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+ - https://huggingface.co/Qwen/Qwen4-35B-A3B
+ - https://huggingface.co/Cloudflare/clef-2
+ - https://huggingface.co/LoyalAI/loyal-6gb
+ - https://huggingface.co/Sandflow/dust-research-v1-9b
+ - https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
