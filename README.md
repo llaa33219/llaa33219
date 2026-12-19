@@ -25,6 +25,6 @@
  - https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
  - https://huggingface.co/Qwen/Qwen4-35B-A3B
  - https://huggingface.co/Cloudflare/clef-2
- - https://huggingface.co/LoyalAI/loyal-6gb
+ - https://huggingface.co/kernels/MiniMaxAI/msa
  - https://huggingface.co/Sandflow/dust-research-v1-9b
  - https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
