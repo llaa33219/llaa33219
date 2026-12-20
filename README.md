@@ -19,7 +19,7 @@
 |**SPEED**|Mojo|Rust|
 
 ## 🌐 Site  
-[🔗 bloupla.net](https://bloupla.net)
+[blouplanet.io](https://blouplanet.io)
 
 ## 👀 What's on my radar
  - https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
