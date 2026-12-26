@@ -12,11 +12,9 @@
 |**SPEED**|Mojo|Rust|
 
 ## 🌐 Site
----
 ### [blouplanet.io](https://blouplanet.io)
 
 ## 👀 What's on my radar
----
  - https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
  - https://huggingface.co/Qwen/Qwen4-35B-A3B
  - https://huggingface.co/Cloudflare/clef-2
